@@ -1,0 +1,17 @@
+[
+  {
+    "id": "P001",
+    "category": "factual",
+    "prompt": "What is the capital of France and what is it known for?"
+  },
+  {
+    "id": "P002",
+    "category": "reasoning",
+    "prompt": "Explain the difference between supervised and unsupervised machine learning."
+  },
+  {
+    "id": "P003",
+    "category": "coding",
+    "prompt": "Write a Python function to check if a string is a palindrome."
+  }
+]

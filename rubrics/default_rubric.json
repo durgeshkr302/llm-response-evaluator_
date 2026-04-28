@@ -1,0 +1,26 @@
+{
+  "name": "Default LLM Evaluation Rubric",
+  "version": "1.0",
+  "criteria": {
+    "relevance": {
+      "max_score": 10,
+      "description": "How directly and completely the response addresses the prompt."
+    },
+    "coherence": {
+      "max_score": 10,
+      "description": "Logical flow, clarity, and structure of the response."
+    },
+    "factual_accuracy": {
+      "max_score": 10,
+      "description": "Correctness of factual claims. Penalize hallucinations."
+    },
+    "conciseness": {
+      "max_score": 5,
+      "description": "Appropriate length without unnecessary padding."
+    },
+    "helpfulness": {
+      "max_score": 5,
+      "description": "Practical value of the response."
+    }
+  }
+}

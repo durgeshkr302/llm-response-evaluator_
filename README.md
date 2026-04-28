@@ -92,8 +92,8 @@ python main.py
 
 ## 👨‍💻 Author
 
-Durgesh Kumar
-B.Tech CSE (AI & ML)
+Durgesh Kumar,
+B.Tech CSE (AI & ML),
 K R Mangalam University
 
 ---
